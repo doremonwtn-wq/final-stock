@@ -60,4 +60,4 @@ Built with the help of AI coding tools. I defined the features and the analysis 
 
 ## Author
 
-Wattanun Tosawake (Mon), Economics, Thammasat University
+Wattanan Tosawake (Mon), Economics, Thammasat University
