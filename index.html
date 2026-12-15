@@ -851,7 +851,7 @@
         const bvps   = (equity && shares) ? equity / shares : null;
 
         peOk = eps != null && eps > 0;
-        document.getElementById('sPE').value = peOk ? (price / eps).toFixed(2) : 'ขาดทุน';
+        document.getElementById('sPE').value = eps == null ? 'N/A' : (peOk ? (price / eps).toFixed(2) : 'ขาดทุน');
 
         pbv = (bvps && bvps > 0) ? price / bvps : null;
         document.getElementById('sPBV').value = pbv != null ? pbv.toFixed(2) : 'N/A';
@@ -947,7 +947,7 @@
     const divZero = !isNaN(div) && div === 0;
 
     if ((!peLoss && isNaN(pe)) || isNaN(div)) {
-      alert('กรุณากรอก P/E และ Dividend Yield ให้ครบ'); return;
+      alert('API ไม่มีข้อมูล P/E ของหุ้นตัวนี้ กรุณากรอก P/E เอง (ดูได้จาก Yahoo Finance)'); return;
     }
 
     const b = benchmarks;
